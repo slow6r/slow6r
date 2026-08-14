@@ -1,5 +1,5 @@
 <h1 align="center">Привет 👋, меня зовут Фёдор</h1>
-<h3 align="center">👤 Я фуллстек разработчик из России, увлекаюсь созданием проектов с дальнейшим выходом на рынок, постоянно ищу контрибьютеров с целью совместной работы</h3>
+<h3 align="center">Fullstack-разработчик · TypeScript, Node.js, Rust — беру проект от идеи до продакшена</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=slow6r&label=Profile%20views&color=0e75b6&style=flat" alt="slow6r" /> </p>
 
