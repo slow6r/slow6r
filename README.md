@@ -5,8 +5,6 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=slow6r" alt="slow6r" /></a> </p>
 
-- 🔭 Сейчас работаю в **ООО «ФЕЛС»**
-
 - 🌱 В работе использую **Rust, TypeScript, Node.js, React, C, Python и всё, что связано с DevOps**
 
 - 💬 Часто интересуюсь **Rust, Node.js, PostgreSQL**
