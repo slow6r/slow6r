@@ -42,14 +42,14 @@
 
 ### Stack & Tools
 
-<table>
+<table width="100%">
   <tr>
-    <td width="26%"><b>Core Languages</b></td>
-    <td width="34%">
+    <td width="22%"><b>Core Languages</b></td>
+    <td width="38%">
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=rust,ts,py,kotlin&theme=dark" />
-        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=rust,ts,py,kotlin&theme=light" />
-        <img src="https://skillicons.dev/icons?i=rust,ts,py,kotlin&theme=dark" height="38" alt="Core Languages" />
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=rust%2Cts%2Cpy%2Ckotlin&amp;theme=dark" />
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=rust%2Cts%2Cpy%2Ckotlin&amp;theme=light" />
+        <img src="https://skillicons.dev/icons?i=rust%2Cts%2Cpy%2Ckotlin&amp;theme=dark" height="36" alt="Core Languages" />
       </picture>
     </td>
     <td width="40%"><sub><code>Rust 2021</code> · <code>TypeScript (Strict)</code> · <code>Python</code> · <code>Kotlin</code></sub></td>
@@ -58,9 +58,9 @@
     <td><b>Backend &amp; Data</b></td>
     <td>
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nestjs,nodejs,fastapi,postgres,redis,kafka&theme=dark" />
-        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nestjs,nodejs,fastapi,postgres,redis,kafka&theme=light" />
-        <img src="https://skillicons.dev/icons?i=nestjs,nodejs,fastapi,postgres,redis,kafka&theme=dark" height="38" alt="Backend & Data" />
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nestjs%2Cnodejs%2Cfastapi%2Cpostgres%2Credis%2Ckafka&amp;theme=dark" />
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nestjs%2Cnodejs%2Cfastapi%2Cpostgres%2Credis%2Ckafka&amp;theme=light" />
+        <img src="https://skillicons.dev/icons?i=nestjs%2Cnodejs%2Cfastapi%2Cpostgres%2Credis%2Ckafka&amp;theme=dark" height="36" alt="Backend & Data" />
       </picture>
     </td>
     <td><sub><code>Tokio</code> · <code>Axum</code> · <code>NestJS</code> · <code>FastAPI</code> · <code>PostgreSQL</code> · <code>Redis</code> · <code>Kafka</code></sub></td>
@@ -69,9 +69,9 @@
     <td><b>Frontend &amp; Mobile</b></td>
     <td>
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,androidstudio&theme=dark" />
-        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react,androidstudio&theme=light" />
-        <img src="https://skillicons.dev/icons?i=react,androidstudio&theme=dark" height="38" alt="Frontend & Mobile" />
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react%2Candroidstudio&amp;theme=dark" />
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react%2Candroidstudio&amp;theme=light" />
+        <img src="https://skillicons.dev/icons?i=react%2Candroidstudio&amp;theme=dark" height="36" alt="Frontend & Mobile" />
       </picture>
     </td>
     <td><sub><code>React</code> · <code>Feature-Sliced Design</code> · <code>Styled Components</code> · <code>Jetpack Compose</code></sub></td>
@@ -80,9 +80,9 @@
     <td><b>Infra &amp; DevOps</b></td>
     <td>
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker,linux,nginx,git,githubactions&theme=dark" />
-        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=docker,linux,nginx,git,githubactions&theme=light" />
-        <img src="https://skillicons.dev/icons?i=docker,linux,nginx,git,githubactions&theme=dark" height="38" alt="Infra & DevOps" />
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker%2Clinux%2Cnginx%2Cgit%2Cgithubactions&amp;theme=dark" />
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=docker%2Clinux%2Cnginx%2Cgit%2Cgithubactions&amp;theme=light" />
+        <img src="https://skillicons.dev/icons?i=docker%2Clinux%2Cnginx%2Cgit%2Cgithubactions&amp;theme=dark" height="36" alt="Infra & DevOps" />
       </picture>
     </td>
     <td><sub><code>Docker</code> · <code>Linux</code> · <code>Nginx</code> · <code>Git</code> · <code>GitHub Actions CI/CD</code></sub></td>
