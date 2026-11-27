@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="22" height="22" shape-rendering="crispEdges">
+  <path fill="#161e2e" d="M1 0h14v1h-14zM15 1h1v3h-1zM0 1h1v3h-1zM0 4h16v1h-16zM15 5h1v3h-1zM0 5h1v3h-1zM0 8h16v1h-16zM15 9h1v3h-1zM0 9h1v3h-1zM0 12h16v1h-16zM12 13h2v2h-2zM2 13h2v2h-2z"/>
+  <path fill="#64748b" d="M1 1h14v1h-14zM1 5h14v1h-14zM1 9h14v1h-14z"/>
+  <path fill="#334155" d="M8 2h7v1h-7zM1 2h3v2h-3zM8 3h2v1h-2zM12 3h3v1h-3zM8 6h7v1h-7zM1 6h3v2h-3zM8 7h2v1h-2zM12 7h3v1h-3zM8 10h7v1h-7zM1 10h3v2h-3zM8 11h2v1h-2zM12 11h3v1h-3z"/>
+  <path fill="#475569" d="M4 2h4v2h-4zM4 6h4v2h-4zM4 10h4v2h-4z"/>
+  <path fill="#22c55e" d="M10 3h2v1h-2zM10 7h2v1h-2zM10 11h2v1h-2z"/>
+  <rect x="10" y="3" width="2" height="1" fill="#f59e0b"><animate attributeName="opacity" values="0;1;0" calcMode="discrete" dur="1.4s" repeatCount="indefinite"/></rect>
+  <rect x="10" y="11" width="2" height="1" fill="#38bdf8"><animate attributeName="opacity" values="1;0;1" calcMode="discrete" dur="1.9s" repeatCount="indefinite"/></rect>
+</svg>

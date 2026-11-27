@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 10" width="900" height="30" shape-rendering="crispEdges" role="presentation">
+  <path fill="#f74c00" d="M149 1h2v1h-2zM148 2h4v3h-4zM149 5h2v1h-2z"/>
+  <path fill="#f59e0b" d="M154 2h2v1h-2zM144 2h2v1h-2zM153 3h4v1h-4zM143 3h4v1h-4z"/>
+  <path fill="#252b42" d="M166 4h134v1h-134zM0 4h134v1h-134z"/>
+  <g>
+    <animateMotion path="M18,2 C55,6 95,1 130,5" dur="9s" repeatCount="indefinite"/>
+    <path fill="#e11d48" d="M0 0h2v1h-2zM1 1h2v1h-2z"/>
+  </g>
+  <g>
+    <animateMotion path="M170,5 C210,1 250,6 286,2" dur="10.5s" begin="-4s" repeatCount="indefinite"/>
+    <path fill="#f59e0b" d="M0 0h2v1h-2zM1 1h2v1h-2z"/>
+  </g>
+</svg>
