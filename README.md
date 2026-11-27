@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/pixel-beach-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/pixel-beach-light.svg" />
-    <img alt="Fedor — Systems & Full-Stack Engineer · Rust, TypeScript (NestJS / React), Python & AI" src="./assets/pixel-beach-dark.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/pixel-beach-dark-v2.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/pixel-beach-light-v2.svg" />
+    <img alt="Fedor — Systems & Full-Stack Engineer · Rust, TypeScript (NestJS / React), Python & AI" src="./assets/pixel-beach-dark-v2.svg" width="100%" />
   </picture>
 </p>
 
