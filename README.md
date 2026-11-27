@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="mailto:Slow6rrr@yandex.ru"><img src="https://img.shields.io/badge/Email-Slow6rrr%40yandex.ru-f74c00?style=flat-square&labelColor=181c28" height="22" alt="Email" /></a>&nbsp;
+  <a href="mailto:lodikovf@gmail.com"><img src="https://img.shields.io/badge/Email-lodikovf%40google.com-f74c00?style=flat-square&labelColor=181c28" height="22" alt="Email" /></a>&nbsp;
   <a href="https://discord.gg/455783327887261706"><img src="https://img.shields.io/badge/Discord-slow6r-5865F2?style=flat-square&labelColor=181c28" height="22" alt="Discord" /></a>&nbsp;
   <img src="https://img.shields.io/badge/Location-Finland-eab308?style=flat-square&labelColor=181c28" height="22" alt="Location: Finland" />&nbsp;
   <img src="https://komarev.com/ghpvc/?username=slow6r&label=Views&color=ea580c&style=flat-square" height="22" alt="Profile views" />
