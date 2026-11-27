@@ -1,0 +1,415 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" width="900" height="260" role="img" aria-label="Fedor — Systems &amp; Full-Stack Engineer">
+  <defs>
+    <clipPath id="card-clip">
+      <rect x="0" y="0" width="900" height="260" rx="16" />
+    </clipPath>
+
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b0f17" />
+      <stop offset="52%" stop-color="#111622" />
+      <stop offset="100%" stop-color="#1a131e" />
+    </linearGradient>
+
+    <radialGradient id="glow-amber" cx="82%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="glow-crimson" cx="68%" cy="68%" r="45%">
+      <stop offset="0%" stop-color="#e11d48" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#e11d48" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="glow-cool" cx="15%" cy="20%" r="42%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.05" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Botanical Leaf 1: Japanese Maple (Momiji) -->
+    <g id="leaf-maple">
+      <path d="M 0,9 C 3,9 7,11 10.5,9.5 C 8.5,6.8 6.8,4.8 5.8,3.6 C 9.8,2.8 14.5,1.6 17.5,-2.2 C 12.6,-3.2 9.5,-3 6.6,-1.8 C 5.8,-6.8 3.8,-12.5 0,-17.5 C -3.8,-12.5 -5.8,-6.8 -6.6,-1.8 C -9.5,-3 -12.6,-3.2 -17.5,-2.2 C -14.5,1.6 -9.8,2.8 -5.8,3.6 C -6.8,4.8 -8.5,6.8 -10.5,9.5 C -7,11 -3,9 0,9 Z" />
+      <path d="M 0,14.5 Q -0.8,11.5 0,9 L 0,-13 M 0,3.2 L 12,-1.2 M 0,3.2 L -12,-1.2 M 0,6.8 L 7.2,8.2 M 0,6.8 L -7.2,8.2" fill="none" stroke="#1a0c08" stroke-opacity="0.28" stroke-width="0.9" stroke-linecap="round" />
+    </g>
+
+    <!-- Botanical Leaf 2: Wide Ginkgo Biloba Fan -->
+    <g id="leaf-ginkgo">
+      <path d="M 0,10 C 1.4,4.4 7.6,0.4 15.2,-5.6 C 16.4,-7.8 14.2,-10.8 10.2,-12.2 C 6.6,-13.4 2.8,-13.4 1.1,-12.4 L 0,-9.6 L -1.1,-12.4 C -2.8,-13.4 -6.6,-13.4 -10.2,-12.2 C -14.2,-10.8 -16.4,-7.8 -15.2,-5.6 C -7.6,0.4 -1.4,4.4 0,10 Z" />
+      <path d="M 1.6,15.8 Q 0.4,12.8 0,10 M 0,8.5 L 5.6,-10.6 M 0,8.5 L -5.6,-10.6 M 0,8.5 L 11,-7.2 M 0,8.5 L -11,-7.2" fill="none" stroke="#1a0c08" stroke-opacity="0.28" stroke-width="0.85" stroke-linecap="round" />
+    </g>
+
+    <!-- Botanical Leaf 3: Autumn Oak Leaf -->
+    <g id="leaf-oak">
+      <path d="M 0,11 C 2.6,10.2 5.4,8.6 5.2,6.2 C 3.8,5.2 3.2,4.4 4.2,3.4 C 7.6,2.8 9.8,0.6 8.8,-1.8 C 6.8,-2.4 5.6,-3.2 6.4,-4.6 C 8.6,-6.2 8.8,-9.2 6.2,-10.6 C 4.2,-10.6 3.2,-11.2 3.4,-12.8 C 3.2,-15.4 1.6,-17 0,-17 C -1.6,-17 -3.2,-15.4 -3.4,-12.8 C -3.2,-11.2 -4.2,-10.6 -6.2,-10.6 C -8.8,-9.2 -8.6,-6.2 -6.4,-4.6 C -5.6,-3.2 -6.8,-2.4 -8.8,-1.8 C -9.8,0.6 -7.6,2.8 -4.2,3.4 C -3.2,4.4 -3.8,5.2 -5.2,6.2 C -5.4,8.6 -2.6,10.2 0,11 Z" />
+      <path d="M -1.2,15.8 Q -0.3,13.4 0,11 L 0,-14.2 M 0,2.2 L 5.8,-0.6 M 0,-4.5 L 4.8,-8.2 M 0,0.5 L -5.8,-1.4 M 0,-5.5 L -4.8,-8.6" fill="none" stroke="#1a0c08" stroke-opacity="0.28" stroke-width="0.85" stroke-linecap="round" />
+    </g>
+
+    <!-- Botanical Leaf 4: Autumn Birch -->
+    <g id="leaf-birch">
+      <path d="M 0,10.5 C 6.8,8.5 10.2,2.6 8.4,-4.2 C 6.6,-10.2 2.8,-13.8 -0.8,-16.8 C -3,-11.8 -8.6,-6.8 -8.6,1.2 C -8.6,6.8 -4.8,9.6 0,10.5 Z" />
+      <path d="M -1.6,15.8 Q -0.6,13 0,10.5 Q 0,-2 -0.6,-14.2 M -0.1,3.5 L 5.2,-0.5 M -0.2,-2.5 L 4.5,-6.2 M -0.1,1.2 L -5.2,-2.2" fill="none" stroke="#1a0c08" stroke-opacity="0.28" stroke-width="0.85" stroke-linecap="round" />
+    </g>
+
+    <!-- Botanical Leaf 5: Slender Wind-Curved Willow Leaf -->
+    <g id="leaf-willow">
+      <path d="M 0,11.5 C 4.2,6.5 5.2,-1.5 2,-12.5 C -0.4,-8 -4.2,-1.2 -4.2,4.8 C -4.2,8.8 -2,10.8 0,11.5 Z" />
+      <path d="M -1,15.5 Q -0.3,13.5 0,11.5 Q 0.8,0 1.6,-9.8" fill="none" stroke="#1a0c08" stroke-opacity="0.28" stroke-width="0.8" stroke-linecap="round" />
+    </g>
+
+    <style>
+      .font-sans {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, "Helvetica Neue", Arial, sans-serif;
+      }
+      .font-mono {
+        font-family: "JetBrains Mono", "SFMono-Regular", ui-monospace, Consolas, "Liberation Mono", Menlo, monospace;
+      }
+      @keyframes windFlow {
+        0% { stroke-dashoffset: 240; opacity: 0; }
+        25% { opacity: 1; }
+        75% { opacity: 1; }
+        100% { stroke-dashoffset: -240; opacity: 0; }
+      }
+      @keyframes pulseDot {
+        0%, 100% { opacity: 0.95; }
+        50% { opacity: 0.4; }
+      }
+      .wind-line-1 {
+        stroke-dasharray: 80 220;
+        animation: windFlow 10.5s linear infinite;
+      }
+      .wind-line-2 {
+        stroke-dasharray: 65 230;
+        animation: windFlow 13.5s linear -5.2s infinite;
+      }
+      .kicker-dot {
+        animation: pulseDot 3.2s ease-in-out infinite;
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .wind-line-1, .wind-line-2, .kicker-dot {
+          animation: none;
+        }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#card-clip)">
+    <!-- Base Surface & Atmospheric Glows -->
+    <rect width="900" height="260" fill="url(#bg-grad)" />
+    <rect width="900" height="260" fill="url(#glow-amber)" />
+    <rect width="900" height="260" fill="url(#glow-crimson)" />
+    <rect width="900" height="260" fill="url(#glow-cool)" />
+
+    <!-- Soft Autumn Moon / Sun Disc in Upper Right -->
+    <circle cx="788" cy="64" r="46" fill="#fde68a" opacity="0.10" />
+    <circle cx="788" cy="64" r="58" fill="none" stroke="#fbbf24" stroke-opacity="0.09" stroke-width="1" />
+
+    <!-- Subtle Animated Wind Stream Wisps (confined to open sky on right) -->
+    <g fill="none" stroke="#fbbf24" stroke-opacity="0.08" stroke-width="1.1" stroke-linecap="round">
+      <path class="wind-line-1" d="M 915,48 C 810,68 720,46 610,88 C 555,109 510,115 468,124" />
+      <path class="wind-line-2" d="M 910,122 C 810,142 715,118 615,162 C 560,186 515,194 475,204" />
+    </g>
+
+    <!-- Parallax Layer 1: Distant Background Leaves -->
+    <g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0; 0.30; 0.30; 0" keyTimes="0; 0.10; 0.86; 1" dur="21.0s" begin="-3.2s" repeatCount="indefinite" />
+      <animateMotion path="M 940.0,15.0 C 932.0,46.5 835.4,83.8 820.0,106.7 C 756.0,138.1 751.8,175.5 700.0,198.3 C 692.0,229.8 595.4,267.1 580.0,290.0" dur="21.0s" begin="-3.2s" repeatCount="indefinite" />
+      <g>
+        <animateTransform attributeName="transform" type="rotate" values="-26; 28; -26" keyTimes="0; 0.5; 1" calcMode="spline" keySplines="0.42 0 0.58 1; 0.42 0 0.58 1" dur="5.8s" begin="-2.2s" repeatCount="indefinite" />
+        <g>
+          <animateTransform attributeName="transform" type="scale" values="0.46 0.46; 0.21 0.4; 0.46 0.46" keyTimes="0; 0.5; 1" calcMode="spline" keySplines="0.45 0.05 0.55 0.95; 0.45 0.05 0.55 0.95" dur="4.1s" begin="-1.6s" repeatCount="indefinite" />
+          <use href="#leaf-birch" fill="#f59e0b" />
+        </g>
+      </g>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0; 0.26; 0.26; 0" keyTimes="0; 0.10; 0.86; 1" dur="23.5s" begin="-14.0s" repeatCount="indefinite" />
+      <animateMotion path="M 830.0,-25.0 C 767.0,10.8 752.0,50.6 700.0,76.7 C 685.0,112.4 590.8,152.3 570.0,178.3 C 507.0,214.1 492.0,253.9 440.0,280.0" dur="23.5s" begin="-14.0s" repeatCount="indefinite" />
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="37" to="-323" dur="13.0s" begin="-14.0s" repeatCount="indefinite" />
+        <g>
+          <animateTransform attributeName="transform" type="scale" values="0.48 0.48; 0.25 0.44; 0.48 0.48" keyTimes="0; 0.5; 1" calcMode="spline" keySplines="0.45 0.05 0.55 0.95; 0.45 0.05 0.55 0.95" dur="3.7s" begin="-7.0s" repeatCount="indefinite" />
+          <use href="#leaf-willow" fill="#fb923c" />
+        </g>
+      </g>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0; 0.28; 0.28; 0" keyTimes="0; 0.10; 0.86; 1" dur="20.0s" begin="-8.5s" repeatCount="indefinite" />
+      <animateMotion path="M 690.0,-28.0 C 688.0,6.8 587.6,48.4 576.7,73.7 C 510.7,108.5 515.9,150.1 463.3,175.3 C 461.3,210.1 360.9,251.7 350.0,277.0" dur="20.0s" begin="-8.5s" repeatCount="indefinite" />
+      <g>
+        <animateTransform attributeName="transform" type="rotate" values="-28; 30; -28" keyTimes="0; 0.5; 1" calcMode="spline" keySplines="0.42 0 0.58 1; 0.42 0 0.58 1" dur="6.2s" begin="-5.9s" repeatCount="indefinite" />
+        <g>
+          <animateTransform attributeName="transform" type="scale" values="0.44 0.44; 0.26 0.42; 0.44 0.44" keyTimes="0; 0.5; 1" calcMode="spline" keySplines="0.45 0.05 0.55 0.95; 0.45 0.05 0.55 0.95" dur="4.5s" begin="-4.2s" repeatCount="indefinite" />
+          <use href="#leaf-ginkgo" fill="#eab308" />
+        </g>
+      </g>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0; 0.24; 0.24; 0" keyTimes="0; 0.10; 0.86; 1" dur="22.0s" begin="-17.3s" repeatCount="indefinite" />
+      <animateMotion path="M 540.0,-30.0 C 467.5,25.8 445.3,84.2 385.0,125.0 C 364.5,180.8 256.5,239.2 230.0,280.0" dur="22.0s" begin="-17.3s" repeatCount="indefinite" />
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="111" to="-249" dur="15.0s" begin="-17.3s" repeatCount="indefinite" />
+        <g>
+          <animateTransform attributeName="transform" type="scale" values="0.42 0.42; 0.28 0.37; 0.42 0.42" keyTimes="0; 0.5; 1" calcMode="spline" keySplines="0.45 0.05 0.55 0.95; 0.45 0.05 0.55 0.95" dur="4.9s" begin="-8.7s" repeatCount="indefinite" />
+          <use href="#leaf-maple" fill="#e11d48" />
+        </g>
+      </g>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0; 0.22; 0.22; 0" keyTimes="0; 0.10; 0.86; 1" dur="19.5s" begin="-6.1s" repeatCount="indefinite" />
+      <animateMotion path="M 390.0,-25.0 C 368.5,29.4 271.3,85.2 245.0,125.0 C 179.5,179.4 154.9,235.2 100.0,275.0" dur="19.5s" begin="-6.1s" repeatCount="indefinite" />
+      <g>
+        <animateTransform attributeName="transform" type="rotate" values="-30; 32; -30" keyTimes="0; 0.5; 1" calcMode="spline" keySplines="0.42 0 0.58 1; 0.42 0 0.58 1" dur="5.4s" begin="-4.3s" repeatCount="indefinite" />
+        <g>
+          <animateTransform attributeName="transform" type="scale" values="0.45 0.45; 0.21 0.41; 0.45 0.45" keyTimes="0; 0.5; 1" calcMode="spline" keySplines="0.45 0.05 0.55 0.95; 0.45 0.05 0.55 0.95" dur="3.8s" begin="-3.0s" repeatCount="indefinite" />
+          <use href="#leaf-oak" fill="#ea580c" />
+        </g>
+      </g>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0; 0.20; 0.20; 0" keyTimes="0; 0.10; 0.86; 1" dur="24.0s" begin="-11.8s" repeatCount="indefinite" />
+      <animateMotion path="M 250.0,-25.0 C 191.0,29.6 169.4,85.0 120.0,125.0 C 101.0,179.6 13.4,235.0 -10.0,275.0" dur="24.0s" begin="-11.8s" repeatCount="indefinite" />
+      <g>
+        <animateTransform attributeName="transform" type="rotate" values="-31; 33; -31" keyTimes="0; 0.5; 1" calcMode="spline" keySplines="0.42 0 0.58 1; 0.42 0 0.58 1" dur="6.6s" begin="-8.3s" repeatCount="indefinite" />
+        <g>
+          <animateTransform attributeName="transform" type="scale" values="0.4 0.4; 0.21 0.38; 0.4 0.4" keyTimes="0; 0.5; 1" calcMode="spline" keySplines="0.45 0.05 0.55 0.95; 0.45 0.05 0.55 0.95" dur="4.4s" begin="-5.9s" repeatCount="indefinite" />
+          <use href="#leaf-birch" fill="#d97706" />
+        </g>
+      </g>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0; 0.30; 0.30; 0" keyTimes="0; 0.10; 0.86; 1" dur="18.5s" begin="-9.4s" repeatCount="indefinite" />
+      <animateMotion path="M 960.0,85.0 C 934.5,122.0 825.6,163.0 795.0,190.0 C 721.5,227.0 691.8,268.0 630.0,295.0" dur="18.5s" begin="-9.4s" repeatCount="indefinite" />
+      <g>
+        <animateTransform attributeName="transform" type="rotate" values="-32; 34; -32" keyTimes="0; 0.5; 1" calcMode="spline" keySplines="0.42 0 0.58 1; 0.42 0 0.58 1" dur="5.9s" begin="-6.6s" repeatCount="indefinite" />
+        <g>
+          <animateTransform attributeName="transform" type="scale" values="0.5 0.5; 0.3 0.44; 0.5 0.5" keyTimes="0; 0.5; 1" calcMode="spline" keySplines="0.45 0.05 0.55 0.95; 0.45 0.05 0.55 0.95" dur="4.0s" begin="-4.7s" repeatCount="indefinite" />
+          <use href="#leaf-ginkgo" fill="#eab308" />
+        </g>
+      </g>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0; 0.26; 0.26; 0" keyTimes="0; 0.10; 0.86; 1" dur="22.5s" begin="-1.7s" repeatCount="indefinite" />
+      <animateMotion path="M 780.0,-30.0 C 773.0,5.7 671.7,47.4 656.7,73.3 C 589.7,109.0 587.4,150.7 533.3,176.7 C 526.3,212.3 425.0,254.1 410.0,280.0" dur="22.5s" begin="-1.7s" repeatCount="indefinite" />
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="259" to="-101" dur="14.2s" begin="-1.7s" repeatCount="indefinite" />
+        <g>
+          <animateTransform attributeName="transform" type="scale" values="0.46 0.46; 0.31 0.42; 0.46 0.46" keyTimes="0; 0.5; 1" calcMode="spline" keySplines="0.45 0.05 0.55 0.95; 0.45 0.05 0.55 0.95" dur="4.6s" begin="-0.8s" repeatCount="indefinite" />
+          <use href="#leaf-maple" fill="#dc2626" />
+        </g>
+      </g>
+    </g>
+    </g>
+
+    <!-- Graceful Swaying Autumn Branch in Top-Right -->
+    <g>
+      <animateTransform attributeName="transform" type="rotate" values="-0.9 905 -5; 1.2 905 -5; -0.9 905 -5" keyTimes="0; 0.5; 1" calcMode="spline" keySplines="0.42 0 0.58 1; 0.42 0 0.58 1" dur="7.5s" repeatCount="indefinite" />
+      <!-- Main tapering bough & twigs -->
+      <g opacity="0.78">
+        <path d="M 912,-6 C 858,14 804,28 742,36 C 694,42 652,38 614,28 C 652,41 695,46 744,41 C 805,35 860,22 914,2 Z" fill="#463b49" />
+        <path d="M 832,22 C 798,46 766,68 724,84 C 768,71 802,50 838,24 Z" fill="#463b49" />
+        <path d="M 762,36 C 730,52 694,60 662,62 C 696,63 732,56 767,38 Z" fill="#463b49" />
+        <path d="M 872,11 C 854,38 836,62 808,82 C 839,64 859,41 878,13 Z" fill="#463b49" />
+      </g>
+
+      <!-- Resting leaves rustling gently on twigs -->
+      <g transform="translate(616, 28)">
+        <g>
+          <animateTransform attributeName="transform" type="rotate" values="52; 64; 52" keyTimes="0; 0.5; 1" calcMode="spline" keySplines="0.42 0 0.58 1; 0.42 0 0.58 1" dur="4.2s" repeatCount="indefinite" />
+          <use href="#leaf-maple" transform="scale(0.68)" fill="#ea580c" opacity="0.88" />
+        </g>
+      </g>
+      <g transform="translate(664, 62)">
+        <g>
+          <animateTransform attributeName="transform" type="rotate" values="35; 48; 35" keyTimes="0; 0.5; 1" calcMode="spline" keySplines="0.42 0 0.58 1; 0.42 0 0.58 1" dur="4.8s" begin="-1.6s" repeatCount="indefinite" />
+          <use href="#leaf-ginkgo" transform="scale(0.60)" fill="#eab308" opacity="0.86" />
+        </g>
+      </g>
+      <g transform="translate(725, 84)">
+        <g>
+          <animateTransform attributeName="transform" type="rotate" values="28; 42; 28" keyTimes="0; 0.5; 1" calcMode="spline" keySplines="0.42 0 0.58 1; 0.42 0 0.58 1" dur="3.9s" begin="-2.4s" repeatCount="indefinite" />
+          <use href="#leaf-maple" transform="scale(0.74)" fill="#e11d48" opacity="0.90" />
+        </g>
+      </g>
+      <g transform="translate(808, 82)">
+        <g>
+          <animateTransform attributeName="transform" type="rotate" values="18; 31; 18" keyTimes="0; 0.5; 1" calcMode="spline" keySplines="0.42 0 0.58 1; 0.42 0 0.58 1" dur="4.5s" begin="-0.9s" repeatCount="indefinite" />
+          <use href="#leaf-birch" transform="scale(0.66)" fill="#f59e0b" opacity="0.85" />
+        </g>
+      </g>
+      <g transform="translate(702, 39)">
+        <g>
+          <animateTransform attributeName="transform" type="rotate" values="-22; -10; -22" keyTimes="0; 0.5; 1" calcMode="spline" keySplines="0.42 0 0.58 1; 0.42 0 0.58 1" dur="5.1s" begin="-3.1s" repeatCount="indefinite" />
+          <use href="#leaf-willow" transform="scale(0.64)" fill="#fb923c" opacity="0.82" />
+        </g>
+      </g>
+    </g>
+
+    <!-- Parallax Layer 2: Midground Drifting Leaves -->
+    <g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0; 0.88; 0.88; 0" keyTimes="0; 0.10; 0.86; 1" dur="14.5s" begin="-2.4s" repeatCount="indefinite" />
+      <animateMotion path="M 885.0,22.0 C 884.0,51.2 772.8,89.2 761.7,110.3 C 688.7,139.6 696.3,177.5 638.3,198.7 C 637.3,227.9 526.1,265.9 515.0,287.0" dur="14.5s" begin="-2.4s" repeatCount="indefinite" />
+      <g>
+        <animateTransform attributeName="transform" type="rotate" values="-34; 36; -34" keyTimes="0; 0.5; 1" calcMode="spline" keySplines="0.42 0 0.58 1; 0.42 0 0.58 1" dur="4.6s" begin="-1.7s" repeatCount="indefinite" />
+        <g>
+          <animateTransform attributeName="transform" type="scale" values="0.84 0.84; 0.39 0.81; 0.84 0.84" keyTimes="0; 0.5; 1" calcMode="spline" keySplines="0.45 0.05 0.55 0.95; 0.45 0.05 0.55 0.95" dur="3.4s" begin="-1.2s" repeatCount="indefinite" />
+          <use href="#leaf-maple" fill="#ea580c" />
+        </g>
+      </g>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0; 0.85; 0.85; 0" keyTimes="0; 0.10; 0.86; 1" dur="15.8s" begin="-9.7s" repeatCount="indefinite" />
+      <animateMotion path="M 795.0,-24.0 C 726.0,10.6 733.1,52.6 678.3,77.7 C 677.3,112.2 572.2,154.3 561.7,179.3 C 492.7,213.9 499.8,255.9 445.0,281.0" dur="15.8s" begin="-9.7s" repeatCount="indefinite" />
+      <g>
+        <animateTransform attributeName="transform" type="rotate" values="-26; 37; -26" keyTimes="0; 0.5; 1" calcMode="spline" keySplines="0.42 0 0.58 1; 0.42 0 0.58 1" dur="5.1s" begin="-6.8s" repeatCount="indefinite" />
+        <g>
+          <animateTransform attributeName="transform" type="scale" values="0.78 0.78; 0.41 0.69; 0.78 0.78" keyTimes="0; 0.5; 1" calcMode="spline" keySplines="0.45 0.05 0.55 0.95; 0.45 0.05 0.55 0.95" dur="3.9s" begin="-4.8s" repeatCount="indefinite" />
+          <use href="#leaf-ginkgo" fill="#eab308" />
+        </g>
+      </g>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0; 0.84; 0.84; 0" keyTimes="0; 0.10; 0.86; 1" dur="13.6s" begin="-6.8s" repeatCount="indefinite" />
+      <animateMotion path="M 935.0,58.0 C 911.0,99.1 785.9,145.6 755.0,175.5 C 671.0,216.6 644.9,263.1 575.0,293.0" dur="13.6s" begin="-6.8s" repeatCount="indefinite" />
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="10" to="370" dur="10.5s" begin="-6.8s" repeatCount="indefinite" />
+        <g>
+          <animateTransform attributeName="transform" type="scale" values="0.78 0.78; 0.47 0.72; 0.78 0.78" keyTimes="0; 0.5; 1" calcMode="spline" keySplines="0.45 0.05 0.55 0.95; 0.45 0.05 0.55 0.95" dur="3.2s" begin="-3.4s" repeatCount="indefinite" />
+          <use href="#leaf-oak" fill="#d97706" />
+        </g>
+      </g>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0; 0.80; 0.80; 0" keyTimes="0; 0.10; 0.86; 1" dur="16.2s" begin="-12.9s" repeatCount="indefinite" />
+      <animateMotion path="M 680.0,-26.0 C 684.0,8.1 573.7,51.0 566.7,75.7 C 494.7,109.7 509.8,152.7 453.3,177.3 C 457.3,211.4 347.0,254.3 340.0,279.0" dur="16.2s" begin="-12.9s" repeatCount="indefinite" />
+      <g>
+        <animateTransform attributeName="transform" type="rotate" values="-28; 28; -28" keyTimes="0; 0.5; 1" calcMode="spline" keySplines="0.42 0 0.58 1; 0.42 0 0.58 1" dur="4.9s" begin="-9.0s" repeatCount="indefinite" />
+        <g>
+          <animateTransform attributeName="transform" type="scale" values="0.74 0.74; 0.5 0.71; 0.74 0.74" keyTimes="0; 0.5; 1" calcMode="spline" keySplines="0.45 0.05 0.55 0.95; 0.45 0.05 0.55 0.95" dur="3.6s" begin="-6.5s" repeatCount="indefinite" />
+          <use href="#leaf-maple" fill="#dc2626" />
+        </g>
+      </g>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0; 0.82; 0.82; 0" keyTimes="0; 0.10; 0.86; 1" dur="12.8s" begin="-4.3s" repeatCount="indefinite" />
+      <animateMotion path="M 845.0,10.0 C 777.5,42.1 768.4,80.0 713.3,103.3 C 701.8,135.4 600.3,173.3 581.7,196.7 C 514.2,228.8 505.1,266.7 450.0,290.0" dur="12.8s" begin="-4.3s" repeatCount="indefinite" />
+      <g>
+        <animateTransform attributeName="transform" type="rotate" values="-29; 29; -29" keyTimes="0; 0.5; 1" calcMode="spline" keySplines="0.42 0 0.58 1; 0.42 0 0.58 1" dur="4.2s" begin="-3.0s" repeatCount="indefinite" />
+        <g>
+          <animateTransform attributeName="transform" type="scale" values="0.82 0.82; 0.38 0.72; 0.82 0.82" keyTimes="0; 0.5; 1" calcMode="spline" keySplines="0.45 0.05 0.55 0.95; 0.45 0.05 0.55 0.95" dur="3.0s" begin="-2.1s" repeatCount="indefinite" />
+          <use href="#leaf-willow" fill="#f59e0b" />
+        </g>
+      </g>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0; 0.74; 0.74; 0" keyTimes="0; 0.10; 0.86; 1" dur="17.0s" begin="-7.6s" repeatCount="indefinite" />
+      <animateMotion path="M 590.0,-28.0 C 526.0,7.2 534.0,49.1 483.3,74.7 C 483.3,109.8 385.7,151.8 376.7,177.3 C 312.7,212.5 320.7,254.5 270.0,280.0" dur="17.0s" begin="-7.6s" repeatCount="indefinite" />
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="121" to="-239" dur="11.8s" begin="-7.6s" repeatCount="indefinite" />
+        <g>
+          <animateTransform attributeName="transform" type="scale" values="0.72 0.72; 0.38 0.66; 0.72 0.72" keyTimes="0; 0.5; 1" calcMode="spline" keySplines="0.45 0.05 0.55 0.95; 0.45 0.05 0.55 0.95" dur="3.8s" begin="-3.8s" repeatCount="indefinite" />
+          <use href="#leaf-oak" fill="#ea580c" />
+        </g>
+      </g>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0; 0.85; 0.85; 0" keyTimes="0; 0.10; 0.86; 1" dur="12.2s" begin="-10.5s" repeatCount="indefinite" />
+      <animateMotion path="M 955.0,115.0 C 933.5,145.2 827.1,180.5 800.0,202.5 C 728.5,232.8 704.6,268.0 645.0,290.0" dur="12.2s" begin="-10.5s" repeatCount="indefinite" />
+      <g>
+        <animateTransform attributeName="transform" type="rotate" values="-31; 31; -31" keyTimes="0; 0.5; 1" calcMode="spline" keySplines="0.42 0 0.58 1; 0.42 0 0.58 1" dur="4.5s" begin="-7.3s" repeatCount="indefinite" />
+        <g>
+          <animateTransform attributeName="transform" type="scale" values="0.8 0.8; 0.48 0.77; 0.8 0.8" keyTimes="0; 0.5; 1" calcMode="spline" keySplines="0.45 0.05 0.55 0.95; 0.45 0.05 0.55 0.95" dur="3.3s" begin="-5.2s" repeatCount="indefinite" />
+          <use href="#leaf-birch" fill="#fb923c" />
+        </g>
+      </g>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0; 0.50; 0.50; 0" keyTimes="0; 0.10; 0.86; 1" dur="16.8s" begin="-14.6s" repeatCount="indefinite" />
+      <animateMotion path="M 430.0,-28.0 C 415.0,26.9 302.5,85.9 280.0,126.0 C 205.0,180.9 191.5,239.9 130.0,280.0" dur="16.8s" begin="-14.6s" repeatCount="indefinite" />
+      <g>
+        <animateTransform attributeName="transform" type="rotate" values="-32; 32; -32" keyTimes="0; 0.5; 1" calcMode="spline" keySplines="0.42 0 0.58 1; 0.42 0 0.58 1" dur="5.3s" begin="-10.2s" repeatCount="indefinite" />
+        <g>
+          <animateTransform attributeName="transform" type="scale" values="0.66 0.66; 0.44 0.58; 0.66 0.66" keyTimes="0; 0.5; 1" calcMode="spline" keySplines="0.45 0.05 0.55 0.95; 0.45 0.05 0.55 0.95" dur="3.7s" begin="-7.3s" repeatCount="indefinite" />
+          <use href="#leaf-maple" fill="#e11d48" />
+        </g>
+      </g>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0; 0.48; 0.48; 0" keyTimes="0; 0.10; 0.86; 1" dur="15.5s" begin="-5.2s" repeatCount="indefinite" />
+      <animateMotion path="M 180.0,-25.0 C 122.0,29.0 117.0,85.5 70.0,125.0 C 62.0,179.0 -25.5,235.5 -40.0,275.0" dur="15.5s" begin="-5.2s" repeatCount="indefinite" />
+      <g>
+        <animateTransform attributeName="transform" type="rotate" values="-33; 33; -33" keyTimes="0; 0.5; 1" calcMode="spline" keySplines="0.42 0 0.58 1; 0.42 0 0.58 1" dur="4.8s" begin="-3.6s" repeatCount="indefinite" />
+        <g>
+          <animateTransform attributeName="transform" type="scale" values="0.68 0.68; 0.31 0.63; 0.68 0.68" keyTimes="0; 0.5; 1" calcMode="spline" keySplines="0.45 0.05 0.55 0.95; 0.45 0.05 0.55 0.95" dur="3.5s" begin="-2.6s" repeatCount="indefinite" />
+          <use href="#leaf-willow" fill="#f59e0b" />
+        </g>
+      </g>
+    </g>
+    </g>
+
+    <!-- Editorial Typography Block (Left-Aligned) -->
+    <g transform="translate(52, 0)">
+      <!-- Kicker Pill -->
+      <rect x="0" y="42" width="252" height="26" rx="13" fill="#181e2c" stroke="#2d364d" stroke-width="1" />
+      <circle class="kicker-dot" cx="15" cy="55" r="3.5" fill="#ea580c" />
+      <text x="27" y="59" class="font-mono" font-size="11" font-weight="600" letter-spacing="1.1" fill="#d1d5db">SYSTEMS &amp; FULL-STACK ENGINEER</text>
+
+      <!-- Name & Handle -->
+      <text x="0" y="124" class="font-sans" font-size="52" font-weight="800" letter-spacing="-1.2" fill="#f9fafb">Fedor</text>
+      <text x="158" y="122" class="font-mono" font-size="16" font-weight="500" fill="#6b7280">@slow6r</text>
+
+      <!-- Core Stack Subtitle -->
+      <text x="2" y="160" class="font-sans" font-size="17.5" font-weight="500" fill="#cbd5e1">
+        <tspan fill="#f59e0b" font-weight="700">Rust</tspan> · TypeScript (NestJS / React) · Python &amp; AI
+      </text>
+
+      <!-- Subtle Divider -->
+      <line x1="2" y1="184" x2="430" y2="184" stroke="#262f42" stroke-width="1" />
+
+      <!-- Domain Focus Row -->
+      <text x="2" y="210" class="font-mono" font-size="12" font-weight="500" fill="#94a3b8">
+        Async Backends &amp; Tooling <tspan fill="#475569">/</tspan> Multi-Tenant SaaS <tspan fill="#475569">/</tspan> Autonomous Agents
+      </text>
+    </g>
+
+    <!-- Parallax Layer 3: Foreground Crisp Leaves -->
+    <g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0; 0.94; 0.94; 0" keyTimes="0; 0.10; 0.86; 1" dur="11.8s" begin="-3.9s" repeatCount="indefinite" />
+      <animateMotion path="M 925.0,-18.0 C 928.5,15.0 805.3,58.2 796.7,82.0 C 716.2,115.0 731.6,158.2 668.3,182.0 C 671.8,215.0 548.6,258.2 540.0,282.0" dur="11.8s" begin="-3.9s" repeatCount="indefinite" />
+      <g>
+        <animateTransform attributeName="transform" type="rotate" values="-34; 34; -34" keyTimes="0; 0.5; 1" calcMode="spline" keySplines="0.42 0 0.58 1; 0.42 0 0.58 1" dur="4.3s" begin="-2.7s" repeatCount="indefinite" />
+        <g>
+          <animateTransform attributeName="transform" type="scale" values="1.12 1.12; 0.59 1.08; 1.12 1.12" keyTimes="0; 0.5; 1" calcMode="spline" keySplines="0.45 0.05 0.55 0.95; 0.45 0.05 0.55 0.95" dur="3.1s" begin="-1.9s" repeatCount="indefinite" />
+          <use href="#leaf-maple" fill="#e11d48" />
+        </g>
+      </g>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0; 0.92; 0.92; 0" keyTimes="0; 0.10; 0.86; 1" dur="12.6s" begin="-9.8s" repeatCount="indefinite" />
+      <animateMotion path="M 860.0,38.0 C 766.5,80.9 751.5,131.8 675.0,163.0 C 657.5,205.9 517.1,256.8 490.0,288.0" dur="12.6s" begin="-9.8s" repeatCount="indefinite" />
+      <g>
+        <animateTransform attributeName="transform" type="rotate" values="-26; 35; -26" keyTimes="0; 0.5; 1" calcMode="spline" keySplines="0.42 0 0.58 1; 0.42 0 0.58 1" dur="4.7s" begin="-6.9s" repeatCount="indefinite" />
+        <g>
+          <animateTransform attributeName="transform" type="scale" values="1.04 1.04; 0.62 0.92; 1.04 1.04" keyTimes="0; 0.5; 1" calcMode="spline" keySplines="0.45 0.05 0.55 0.95; 0.45 0.05 0.55 0.95" dur="3.5s" begin="-4.9s" repeatCount="indefinite" />
+          <use href="#leaf-ginkgo" fill="#eab308" />
+        </g>
+      </g>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0; 0.90; 0.90; 0" keyTimes="0; 0.10; 0.86; 1" dur="13.4s" begin="-0.8s" repeatCount="indefinite" />
+      <animateMotion path="M 745.0,-28.0 C 748.5,6.5 631.4,50.4 623.3,75.3 C 546.8,109.8 561.7,153.7 501.7,178.7 C 505.2,213.1 388.1,257.1 380.0,282.0" dur="13.4s" begin="-0.8s" repeatCount="indefinite" />
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="343" to="-17" dur="9.6s" begin="-0.8s" repeatCount="indefinite" />
+        <g>
+          <animateTransform attributeName="transform" type="scale" values="1.02 1.02; 0.68 0.94; 1.02 1.02" keyTimes="0; 0.5; 1" calcMode="spline" keySplines="0.45 0.05 0.55 0.95; 0.45 0.05 0.55 0.95" dur="3.3s" begin="-0.4s" repeatCount="indefinite" />
+          <use href="#leaf-birch" fill="#ea580c" />
+        </g>
+      </g>
+    </g>
+    </g>
+  </g>
+
+  <!-- Crisp Card Frame Border -->
+  <rect x="0.5" y="0.5" width="899" height="259" rx="15.5" fill="none" stroke="#262d3d" stroke-width="1" />
+</svg>

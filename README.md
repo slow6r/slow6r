@@ -1,5 +1,10 @@
-<h1 align="center">Fedor</h1>
-<h3 align="center">Systems & Full-Stack Engineer · Rust, TypeScript (NestJS / React), Python & AI</h3>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+    <img alt="Fedor — Systems & Full-Stack Engineer · Rust, TypeScript (NestJS / React), Python & AI" src="./assets/hero-dark.svg" width="100%" />
+  </picture>
+</p>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=slow6r&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
